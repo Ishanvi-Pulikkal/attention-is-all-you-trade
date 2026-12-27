@@ -43,7 +43,7 @@ Pick `.venv` as the kernel, same as last week. You don't need a GPU. Training ta
 ## What to do (in order)
 
 1. **`01_rnn_basics.ipynb`**, *Mission 1: The Tape With No Label.* Your first two RNNs. One keeps a running total, the other learns a code. *(Core)*
-2. **`02_rnn_attention.ipynb`**, *Mission 2: The Incursion.* An RNN that needs the future as well as the past, then attention. Before Task 3, watch [this 16-minute video](https://www.youtube.com/watch?v=PSs6nxngL6k). *(Core)*
+2. **`02_rnn_attention.ipynb`**, *Mission 2: The Incursion.* An RNN that needs the future as well as the past, then attention. Before Task 3, watch Andrew Ng explain attention, in [part 1](https://www.youtube.com/watch?v=SysgYptB198) (10 minutes) and [part 2](https://www.youtube.com/watch?v=quoGRI-1l0A) (12 minutes). *(Core)*
 
 Fill in the `TODO`s, then uncomment the `train()` line at the end of each task.
 
@@ -60,9 +60,9 @@ Before you push, **Restart + Run All** on each notebook (root README, *Save your
 | Topic | Open this |
 |---|---|
 | Neural networks, from zero | [3Blue1Brown's playlist](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) |
-| RNNs | [StatQuest's video](https://www.youtube.com/watch?v=AsNTP8Kwu80), [`nn.RNN` docs](https://docs.pytorch.org/docs/stable/generated/torch.nn.RNN.html) |
-| Encoder-decoders, if the attention video loses you | [StatQuest's video](https://www.youtube.com/watch?v=L8HKweZIOmg) |
-| LSTMs | [StatQuest's video](https://www.youtube.com/watch?v=YCzL96nL7j0), [Harvard's notebook](https://harvard-iacs.github.io/2021-CS109B/lectures/lecture21/notebook/) |
+| RNNs | [Michael Phi's illustrated guide](https://www.youtube.com/watch?v=LHXXI4-IEns), [`nn.RNN` docs](https://docs.pytorch.org/docs/stable/generated/torch.nn.RNN.html) |
+| Encoder-decoders, if the attention videos lose you | [Andrew Ng's video](https://www.youtube.com/watch?v=_i3aqgKVNQI) |
+| LSTMs | [Michael Phi's illustrated guide](https://www.youtube.com/watch?v=8HyCNIVRbSU), [Harvard's notebook](https://harvard-iacs.github.io/2021-CS109B/lectures/lecture21/notebook/) |
 
 ---
 
