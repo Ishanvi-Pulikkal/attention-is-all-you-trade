@@ -21,7 +21,7 @@ He drags himself to the bottom shelf. He runs his thumb over labels he can't rea
 
 > **The Watcher:** "I always watched people who couldn't see me. Now you're the one watching. Write down what you see."
 
-> **The Watcher:** "Keep watching. All the way to the"
+> **The Watcher:** "Keep watching. All the way to the..."
 
 *The screen cuts to black.*
 
